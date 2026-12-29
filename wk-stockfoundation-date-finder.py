@@ -19,4 +19,4 @@ def merge_ticker_data(tickers_file, foundation_file, output_file):
     print(f"Data exported to '{output_file}'")
 
 # Example usage
-merge_ticker_data(r"C:\Users\USERNAME\Downloads\Project\stock_performance_comparison-percent.txt", r"C:\Users\USERNAME\Downloads\Project\table_0.txt", r"C:\Users\USERNAME\Downloads\Project\merged_tickers_foundation_dates.txt")
+merge_ticker_data("stock_performance_comparison-percent.txt", "table_0.txt", "merged_tickers_foundation_dates.txt")

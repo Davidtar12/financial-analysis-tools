@@ -50,7 +50,7 @@ def main(stock_input):
     df = pd.DataFrame(performances)
 
     # Export to text file
-    df.to_csv(r"C:\Users\USERNAME\Downloads\Project\stock_performance_comparison-percentUNIQUEall.txt", sep='\t', index=False)
+    df.to_csv("stock_performance_comparison-percentUNIQUEall.txt", sep='\t', index=False)
     return df
 
 # Example usage

@@ -1,0 +1,10 @@
+python-dotenv
+requests
+numpy
+pandas
+yfinance
+matplotlib
+plotly
+tqdm
+yahooquery
+edgartools              # wk-annual-PE-average-edgar-yfinance.py
